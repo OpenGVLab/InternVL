@@ -1038,7 +1038,7 @@ or directly in the [notebook](benchmark/results.ipynb).
 - Support for zero-shot classification and zero-shot retrieval
 - Support for [OpenCLIP](https://github.com/mlfoundations/open_clip) pre-trained models
 - Support various datasets from [torchvision](https://pytorch.org/vision/stable/datasets.html), [tensorflow datasets](https://www.tensorflow.org/datasets), and [VTAB](https://github.com/google-research/task_adaptation).
-- Support [Japanese CLIP by rinna](https://github.com/rinnakk/japanese-clip)
+- Support Japanese CLIP by rinna
 
 ### How to install?
 
@@ -1055,7 +1055,7 @@ ViT-B-32,openai
 to get the list of datasets
 
 ```
-wget https://raw.githubusercontent.com/LAION-AI/CLIP_benchmark/main/benchmark/webdatasets.txt
+wget https://raw.githubusercontent.com/LAION-AI/CLIP_benchmark/main/clip_benchmark/datasets/webdatasets.txt
 ```
 
 Then to run
